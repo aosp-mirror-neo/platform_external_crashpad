@@ -156,9 +156,9 @@ cc_library(
         "//snapshot",
         "//snapshot:test_support",
         "//test",
-        "//test:googletest_main",
         "//third_party/mini_chromium:base",
         "//util",
+        "@googletest//:gtest",
     ],
 )
 
@@ -199,8 +199,9 @@ cc_test(
         "//snapshot",
         "//snapshot:test_support",
         "//test",
+        "//test:googletest_main",
         "//third_party/mini_chromium:base",
         "//util",
-        "@googletest//:gtest_main",
+        "@googletest//:gtest",
     ],
 )
