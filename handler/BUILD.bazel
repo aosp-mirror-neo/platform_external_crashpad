@@ -241,7 +241,7 @@ cc_test(
         "//test:googlemock_main",
         "//third_party/mini_chromium:base",
         "//util",
-        "@googletest//:gtest_main",
+        "@googletest//:gtest",
     ],
 )
 
